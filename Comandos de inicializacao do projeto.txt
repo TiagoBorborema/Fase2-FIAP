@@ -1,0 +1,25 @@
+npm init -y
+
+npm i -D @types/node tsup tsx typescript fastify
+
+@types/node --> Biblioteca com os tipos Node.JS
+
+tsup --> Biblioteca para fazer o transpiler o nosso código com zero configuração
+tsx --> Biblioteca para executar nosso código typescript com zero configuração.
+fastify --> é um web Framework rápido e simples -  foi desenvolvido inspirado no express e no Hapi.
+
+npm i fastity
+
+
+biblioteca ZOD --> para validação de schemas
+biblioteca DOTENV --> para adicionarmos variáveis de ambiente no processo do NODE.JS
+ESLint --> FErramenta de análise do código estática, para identificar padrões problemáticos encontados
+           no código JavaScript.
+
+npm i -D @typescript-eslint/parser@6.21.0
+npm i -D eslint@8.57.0
+npm i -D eslint-config-prettier@9.1.0
+npm i -D eslint-config-standard@17.1.0
+npm i -D eslint-plugin-import@2.29.1
+npm i -D eslint-plugin-n@16.6.2 
+npm i -D eslint-plugin-prettier@5.1.3
